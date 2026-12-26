@@ -12,6 +12,8 @@ Plugins built for [MPC Simple](https://mpcsimple.com) on the Akai MPC Sample, re
 2. Copy the `MPC-Simple` folder from it to the top level of the MPC Sample's SD card. Its files go into the card's own `MPC-Simple/Plugins` folder.
 3. Put the card back in the MPC Sample and switch it on.
 
+**Switch the MPC off and back on after copying.** MPC Simple looks for plugins only when it starts, so this applies however the files got there, including over USB with the card still in the MPC.
+
 Each download has a `README.txt` with what the plugin needs and where to find it in MPC Simple.
 
 ## Licenses
